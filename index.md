@@ -1,1 +1,1 @@
-- [glosary][w:GLOSSARY]
+- [[GLOSSARY]]
